@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌌 Home</title>
+  <style>
+    /* Base styling */
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      color: white;
+      background: black url('https://raw.githubusercontent.com/MarwanAlsoltany/CSS-Animated-Stars/main/stars.png') repeat;
+      animation: moveStars 200s linear infinite;
+    }
+
+    @keyframes moveStars {
+      from {background-position: 0 0;}
+      to {background-position: -10000px 5000px;}
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(20,20,40,0.95); /* dark blue bar */
+      padding: 15px 0;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+      z-index: 10;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    nav a:hover {
+      color: #ffd700; /* gold hover */
+    }
+
+    /* Content container */
+    .container {
+      padding-top: 120px; /* space below navbar */
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .section {
+      margin: 60px 0;
+      padding: 30px;
+      background: rgba(0,0,0,0.65);
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="notes.html">Notes</a>
+    <a href="research.html">Research</a>
+    <a href="ideas.html">Ideas</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- Content -->
+  <div class="container">
+    <div class="section">
+      <h1>Welcome to My Universe 🌌</h1>
+      <p>Hi, I’m [Your Name]. This is my professional website where I share my research, notes, and ideas in a warm way.</p>
+    </div>
+    <div class="section">
+      <h2>Why This Website?</h2>
+      <p>I built this space to connect with others who love physics and science, and to share my journey as I learn, explore, and create new theories.</p>
+    </div>
+  </div>
+</body>
+</html>
